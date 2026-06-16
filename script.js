@@ -1,7 +1,7 @@
 // State variables
 let currentSlide = 0;
 const slides = document.querySelectorAll('.slide');
-const totalSlides = slides.length; // Includes welcome slide (0) and 6 content slides (1-6)
+const totalSlides = slides.length; // Includes welcome slide (0) and 15 content slides (1-15)
 const progress = document.getElementById('slide-progress');
 const currentNumEl = document.getElementById('current-slide-num');
 const totalNumEl = document.getElementById('total-slide-num');
@@ -11,17 +11,26 @@ const menuBtn = document.getElementById('menu-btn');
 
 // Slide module titles matching slide indexes
 const moduleTitles = [
-    "Casas Goianita - Treinamento de Gerentes de Loja",
-    "Módulo 1: Rotinas Operacionais & Indicadores",
-    "Módulo 2: Gestão de Pessoas & Liderança",
-    "Módulo 3: Vendas, Orçamentos & Trocas",
-    "Módulo 4: Estoque de Elite & Auditoria (5S)",
-    "Módulo 5: Frente de Caixa & Segurança Operacional",
-    "Módulo 6: Atendimento Omnichannel & Expedição"
+    "Casa Goianita - Treinamento de Gerentes de Loja",
+    "Módulo 1: O Papel do Gerente (O Maestro)",
+    "Módulo 2: A Reunião Semanal da Loja",
+    "Módulo 3: Rotina Diária & O Fluxo da Realidade",
+    "Módulo 4: Rotina de Sábado (O Dia do Espetáculo)",
+    "Módulo 5: Onboarding de Processos: O \"Fazer Junto\"",
+    "Módulo 6: Domínio dos Indicadores Vitais",
+    "Módulo 7: Política de Descontos & Negociação",
+    "Módulo 8: Processo Padrão de Trocas",
+    "Módulo 9: Auditoria de Estoque & Contagens",
+    "Módulo 10: Checklists Operacionais (Abertura, Fechamento e TI)",
+    "Módulo 11: Compras e Curadoria de Produtos",
+    "Módulo 12: Gestão Estratégica & Inteligência de Estoque",
+    "Módulo 13: Ciclos de Médio Prazo (Mensais e Feedbacks)",
+    "Módulo 14: Gestão de Pessoal & Disciplina",
+    "Módulo 15: CX & Atendimento Comportamental"
 ];
 
 // Initialize counter display
-totalNumEl.innerText = totalSlides - 1; // Content slides count (6)
+totalNumEl.innerText = totalSlides - 1; // Content slides count (15)
 
 // Go to specific slide
 function goToSlide(index) {

@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Treinamento de Gerentes - Casas Goianita</title>
+    <title>Treinamento de Gerentes — Casa Goianita</title>
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -22,9 +22,9 @@
     <!-- Header Navigation -->
     <header class="app-header">
         <div class="logo">
-            <span class="logo-accent">Casas</span> Goianita
+            <span class="logo-accent">Casa</span> Goianita
         </div>
-        <div class="current-module-title" id="header-module-title">Módulo 1: Rotinas Operacionais & Indicadores</div>
+        <div class="current-module-title" id="header-module-title">Carregando...</div>
         <div class="nav-shortcuts">
             <span>Use <kbd>←</kbd> <kbd>→</kbd> ou <kbd>Espaço</kbd></span>
         </div>
@@ -38,13 +38,20 @@
     <!-- Main Presentation Container -->
     <main class="presentation-container">
         
-        <!-- Welcome Slide -->
+        <!-- Welcome Slide (Slide 0) -->
         <section class="slide active" id="slide-0">
             <div class="slide-content welcome-layout">
                 <div class="welcome-text">
-                    <span class="badge">PROGRAMA DE EXCELÊNCIA</span>
-                    <h1>Treinamento para<br><span class="text-gradient">Gerentes de Loja</span></h1>
-                    <p class="lead">Manual operacional de rotinas, liderança de equipe, controles de estoque e processos omnichannel da Casas Goianita.</p>
+                    <span class="badge">PROGRAMA DE DESENVOLVIMENTO 2026</span>
+                    <h1>Treinamento de<br><span class="text-gradient">Gerentes de Loja</span></h1>
+                    <p class="lead">Rotinas, indicadores e processos essenciais para uma gestão de excelência, onde o gerente é o maestro da operação.</p>
+                    <div class="chips-capa" style="display:flex; flex-wrap:wrap; gap:10px; margin-bottom: 30px;">
+                        <span class="chip" style="padding:6px 14px; border: 1px solid rgba(59,130,246,0.3); border-radius:50px; font-size:12px; color:var(--text-secondary);">O Maestro</span>
+                        <span class="chip" style="padding:6px 14px; border: 1px solid rgba(59,130,246,0.3); border-radius:50px; font-size:12px; color:var(--text-secondary);">Indicadores Vitais</span>
+                        <span class="chip" style="padding:6px 14px; border: 1px solid rgba(59,130,246,0.3); border-radius:50px; font-size:12px; color:var(--text-secondary);">Curadoria</span>
+                        <span class="chip" style="padding:6px 14px; border: 1px solid rgba(59,130,246,0.3); border-radius:50px; font-size:12px; color:var(--text-secondary);">Auditoria Antifraude</span>
+                        <span class="chip" style="padding:6px 14px; border: 1px solid rgba(59,130,246,0.3); border-radius:50px; font-size:12px; color:var(--text-secondary);">Gestão Comportamental</span>
+                    </div>
                     <div class="welcome-actions">
                         <button class="btn btn-primary" onclick="nextSlide()">Começar Treinamento <i class="fa-solid fa-arrow-right"></i></button>
                         <a href="https://github.com/EcossistemaLive/treinamento2_gerentes_goianita" target="_blank" class="btn btn-secondary"><i class="fa-brands fa-github"></i> Repositório</a>
@@ -52,355 +59,751 @@
                 </div>
                 <div class="welcome-image">
                     <div class="image-wrapper welcome-gfx">
-                        <i class="fa-solid fa-chalkboard-user"></i>
+                        <i class="fa-solid fa-hotel"></i>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Week 1: Routines & KPIs -->
+        <!-- Module 1: O Papel do Gerente (Slide 1) -->
         <section class="slide" id="slide-1">
             <div class="slide-content grid-2col">
                 <div class="slide-text">
-                    <span class="slide-badge">Semana 1</span>
-                    <h2>Rotinas Operacionais & KPIs</h2>
+                    <span class="slide-badge">Módulo 1</span>
+                    <h2>A Liderança como uma Orquestra</h2>
                     
                     <div class="tabs">
-                        <button class="tab-btn active" data-tab="w1-t1">Rotinas</button>
-                        <button class="tab-btn" data-tab="w1-t2">Ciclos e Indicadores</button>
-                        <button class="tab-btn" data-tab="w1-t3">Como Conduzir</button>
+                        <button class="tab-btn active" data-tab="w1-t1">Pista vs. Ensaio</button>
+                        <button class="tab-btn" data-tab="w1-t2">Governança & Reporte</button>
                     </div>
 
                     <div class="tab-content active" id="w1-t1">
                         <div class="glass-card">
-                            <h3><i class="fa-solid fa-clock"></i> Divisão das Rotinas do Gerente</h3>
+                            <h3><i class="fa-solid fa-wand-magic-sparkles"></i> O Maestro da Loja</h3>
+                            <p class="card-p">A liderança do gerente é definida pela analogia da orquestra: ele divide seu tempo entre o espetáculo e os ensaios incansáveis.</p>
                             <ul class="routine-list">
-                                <li><strong>Diária:</strong> Abertura pontual, acompanhamento de metas em tempo real (Olist), conferência rápida do caixa físico, resolução de entraves fiscais e fechamento.</li>
-                                <li><strong>Semanal:</strong> Reunião de alinhamento com vendedores, auditoria de 5S no estoque e envio do fechamento financeiro consolidado.</li>
-                                <li><strong>Sábado:</strong> Foco total no pico de fluxo. Alinhamento matinal de metas agressivas, supervisão do atendimento, verificação da expedição de presentes e pré-fechamento financeiro da semana.</li>
-                                <li><strong>Ciclo Mensal:</strong> Reunião de resultados, fechamento de comissionamentos e inventário de correção.</li>
+                                <li><strong>Na Pista (O Espetáculo):</strong> O gerente flutua pela loja nos horários de pico, orquestrando o fluxo de clientes, observando o ritmo das vendas e garantindo que o atendimento não desfine (CX).</li>
+                                <li><strong>Nas Rotinas (O Ensaio):</strong> Fora do pico, ele ensaia o time. Ele não fica preso no caixa ou pacote, mas conhece todos os setores, coordenando as entradas: quando abastecer, quando acelerar.</li>
                             </ul>
                         </div>
                     </div>
 
                     <div class="tab-content" id="w1-t2">
                         <div class="glass-card">
-                            <h3><i class="fa-solid fa-chart-line"></i> Indicadores de Sucesso (KPIs)</h3>
-                            <div class="metrics-grid">
-                                <div class="metric-box">
-                                    <span class="metric-val">Faturamento</span>
-                                    <span class="metric-desc">Acompanhar diariamente vs Meta mensal.</span>
+                            <h3><i class="fa-solid fa-comments"></i> Relação Profissional com a Diretoria</h3>
+                            <p class="card-p">Para eliminar a informalidade e reportar os andamentos de forma corporativa e estruturada:</p>
+                            <ul class="routine-list">
+                                <li><strong>Reporte Semanal (Máx. 20 min):</strong> Reunião estruturada baseada em 4 pilares:
+                                    <br>1. <strong>Loja:</strong> Infraestrutura, manutenção e organização visual.
+                                    <br>2. <strong>Estoque:</strong> Rupturas críticas ou excessos de produtos.
+                                    <br>3. <strong>Equipe:</strong> Desempenho e comportamento do time.
+                                    <br>4. <strong>Vendas:</strong> Resultado real contra a meta do período.
+                                </li>
+                                <li><strong>Reunião 1 a 1 (Mensal):</strong> Encontro individual e profundo com a diretoria para fechamento estratégico e planejamento.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="slide-image">
+                    <div class="image-wrapper">
+                        <img src="assets/week2_people.png" alt="O Papel do Gerente">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Module 2: Reunião Semanal (Slide 2) -->
+        <section class="slide" id="slide-2">
+            <div class="slide-content grid-2col">
+                <div class="slide-text">
+                    <span class="slide-badge">Módulo 2</span>
+                    <h2>A Reunião Semanal da Loja</h2>
+                    
+                    <div class="tabs">
+                        <button class="tab-btn active" data-tab="w2-t1">Pauta Obrigatória</button>
+                        <button class="tab-btn" data-tab="w2-t2">Regras de Execução</button>
+                    </div>
+
+                    <div class="tab-content active" id="w2-t1">
+                        <div class="glass-card">
+                            <h3><i class="fa-solid fa-list-ol"></i> Pauta Rígida de 30 Minutos</h3>
+                            <div class="pauta" style="max-height: 380px; overflow-y: auto;">
+                                <div class="pauta-item" style="display:flex; gap:15px; margin-bottom:15px; border-bottom:1px solid rgba(255,255,255,0.05); padding-bottom:10px;">
+                                    <div class="pauta-num" style="min-width:30px; height:30px; background:var(--accent-blue); border-radius:50%; display:flex; align-items:center; justify-content:center; font-weight:bold;">1</div>
+                                    <div class="pauta-corpo">
+                                        <h4 style="font-size:15px; color:#fff;">Vendas: Resultados e Metas (10 min)</h4>
+                                        <p style="font-size:13px; color:var(--text-secondary);">Apresentar faturamento, taxa de conversão e o que faltou. Comunicar a meta atual e foco de produtos.</p>
+                                    </div>
                                 </div>
-                                <div class="metric-box">
-                                    <span class="metric-val">Ticket Médio</span>
-                                    <span class="metric-desc">Faturamento dividido pelo total de vendas.</span>
+                                <div class="pauta-item" style="display:flex; gap:15px; margin-bottom:15px; border-bottom:1px solid rgba(255,255,255,0.05); padding-bottom:10px;">
+                                    <div class="pauta-num" style="min-width:30px; height:30px; background:var(--accent-blue); border-radius:50%; display:flex; align-items:center; justify-content:center; font-weight:bold;">2</div>
+                                    <div class="pauta-corpo">
+                                        <h4 style="font-size:15px; color:#fff;">Estoque e Operação (10 min)</h4>
+                                        <p style="font-size:13px; color:var(--text-secondary);">Informar rupturas, produtos de alto giro em campanha e alinhar funções (vitrine, limpeza, reposição).</p>
+                                    </div>
                                 </div>
-                                <div class="metric-box">
-                                    <span class="metric-val">Taxa de Conversão</span>
-                                    <span class="metric-desc">% de clientes que entram na loja e compram.</span>
-                                </div>
-                                <div class="metric-box">
-                                    <span class="metric-val">Taxa de Ruptura</span>
-                                    <span class="metric-desc">% de itens em falta no estoque físico da loja.</span>
+                                <div class="pauta-item" style="display:flex; gap:15px;">
+                                    <div class="pauta-num" style="min-width:30px; height:30px; background:var(--accent-blue); border-radius:50%; display:flex; align-items:center; justify-content:center; font-weight:bold;">3</div>
+                                    <div class="pauta-corpo">
+                                        <h4 style="font-size:15px; color:#fff;">Alinhamento e Feedback Coletivo (10 min)</h4>
+                                        <p style="font-size:13px; color:var(--text-secondary);">Debater abertamente o processo que teve mais erros no Olist na semana e reforçar o procedimento padrão.</p>
+                                    </div>
                                 </div>
                             </div>
                         </div>
                     </div>
 
-                    <div class="tab-content" id="w1-t3">
-                        <div class="glass-card">
-                            <h3><i class="fa-solid fa-comments"></i> Como Conduzir a Reunião Matinal</h3>
-                            <p class="card-p">Reserve 10 minutos antes de abrir a loja. O gerente deve ser inspirador, não burocrático:</p>
-                            <ol class="step-list">
-                                <li><strong>Reconhecimento:</strong> Elogie resultados do dia anterior e comemore conquistas.</li>
-                                <li><strong>Desafio do Dia:</strong> Apresente a meta diária e foco em produtos específicos de maior margem.</li>
-                                <li><strong>Alinhamento Rápido:</strong> Pergunte se alguém tem algum impedimento ou dúvida e resolva na hora.</li>
-                            </ol>
-                        </div>
-                    </div>
-                </div>
-                <div class="slide-image">
-                    <div class="image-wrapper">
-                        <img src="assets/week1_routines.png" alt="Rotinas e KPIs">
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Week 2: People Management & Behavior -->
-        <section class="slide" id="slide-2">
-            <div class="slide-content grid-2col">
-                <div class="slide-text">
-                    <span class="slide-badge">Semana 2</span>
-                    <h2>Gestão de Pessoas & Comportamental</h2>
-                    
-                    <div class="tabs">
-                        <button class="tab-btn active" data-tab="w2-t1">Liderança</button>
-                        <button class="tab-btn" data-tab="w2-t2">Gargalos Comportamentais</button>
-                        <button class="tab-btn" data-tab="w2-t3">Feedback & Rituais</button>
-                    </div>
-
-                    <div class="tab-content active" id="w2-t1">
-                        <div class="glass-card">
-                            <h3><i class="fa-solid fa-users-gear"></i> O Papel Educativo do Gerente</h3>
-                            <p class="card-p">O gerente de loja não é apenas um supervisor; ele é um instrutor de desenvolvimento contínuo.</p>
-                            <ul class="routine-list">
-                                <li><strong>Exemplo Prático:</strong> Seja o primeiro a adotar os novos processos (como o Olist) com entusiasmo.</li>
-                                <li><strong>Instrução Individual:</strong> Sente-se lado a lado com os vendedores que têm mais dificuldade digital para demonstrar as rotinas.</li>
-                                <li><strong>Criação de Hábito:</strong> Substitua a cobrança punitiva pela repetição e reforço positivo diário.</li>
-                            </ul>
-                        </div>
-                    </div>
-
                     <div class="tab-content" id="w2-t2">
                         <div class="glass-card">
-                            <h3><i class="fa-solid fa-triangle-exclamation"></i> Combatendo o Desinteresse</h3>
-                            <p class="card-p">Como lidar com a resistência à mudança (ex: a recusa em abandonar o Pmenu/legados):</p>
+                            <h3><i class="fa-solid fa-gavel"></i> Regras de Ouro do Ritual</h3>
                             <ul class="routine-list">
-                                <li><strong>Entenda a Dor:</strong> Muitas vezes, o desinteresse esconde medo de errar ou de perder tempo. Ouça as dificuldades deles com o novo sistema.</li>
-                                <li><strong>Demonstre Valor:</strong> Mostre que o Olist evita perda de vendas, calcula a comissão corretamente e otimiza a cotação.</li>
-                                <li><strong>Pacto de Mudança:</strong> Defina prazos claros. O uso do Pmenu deve ser descontinuado por regras corporativas de segurança.</li>
+                                <li><strong>Em Pé e Rápida:</strong> A reunião deve ser feita em pé no salão de vendas para manter a energia e evitar dispersão ou prolongamentos desnecessários.</li>
+                                <li><strong>Sem Conversas Paralelas:</strong> O gerente conduz a pauta de forma focada e impede discussões de problemas individuais (estes são tratados em reuniões 1-on-1).</li>
+                                <li><strong>Foco em Solução:</strong> Identificou-se um erro coletivo? Explique imediatamente a correção sem procurar culpados publicamente.</li>
                             </ul>
-                        </div>
-                    </div>
-
-                    <div class="tab-content" id="w2-t3">
-                        <div class="glass-card">
-                            <h3><i class="fa-solid fa-bullseye"></i> O Ritual de Feedback de 1-on-1</h3>
-                            <p class="card-p">Conduza uma conversa mensal de 15 minutos com cada colaborador:</p>
-                            <ol class="step-list">
-                                <li><strong>Pontos Fortes:</strong> Destaque a atitude positiva ou conquistas no estoque/vendas.</li>
-                                <li><strong>Pontos de Melhoria:</strong> Indique comportamentos específicos a serem ajustados (ex: atrasos, erros de preenchimento).</li>
-                                <li><strong>Plano de Ação:</strong> Combine uma meta simples até o próximo mês (ex: realizar todos os orçamentos no Olist).</li>
-                            </ol>
                         </div>
                     </div>
                 </div>
                 <div class="slide-image">
                     <div class="image-wrapper">
-                        <img src="assets/week2_people.png" alt="Gestão de Pessoas">
+                        <img src="assets/week2_people.png" alt="Reunião Semanal">
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Week 3: Sales, Budgets & Exchanges -->
+        <!-- Module 3: Rotina Diária (Slide 3) -->
         <section class="slide" id="slide-3">
             <div class="slide-content grid-2col">
                 <div class="slide-text">
-                    <span class="slide-badge">Semana 3</span>
-                    <h2>Vendas, Orçamentos & Trocas</h2>
+                    <span class="slide-badge">Módulo 3</span>
+                    <h2>Rotina Diária & O Fluxo da Realidade</h2>
                     
                     <div class="tabs">
-                        <button class="tab-btn active" data-tab="w3-t1">Orçamentos no Olist</button>
-                        <button class="tab-btn" data-tab="w3-t2">Processo de Trocas</button>
-                        <button class="tab-btn" data-tab="w3-t3">Instruindo o Time</button>
+                        <button class="tab-btn active" data-tab="w3-t1">Playbook de Rotina</button>
+                        <button class="tab-btn" data-tab="w3-t2">Cronograma</button>
                     </div>
 
                     <div class="tab-content active" id="w3-t1">
                         <div class="glass-card">
-                            <h3><i class="fa-solid fa-cart-shopping"></i> Abandono do Pmenu e Cotação no Olist</h3>
-                            <p class="card-p">A venda e a cotação precisam seguir exclusivamente pelo Olist para garantir estoque atualizado e comissões automáticas.</p>
+                            <h3><i class="fa-solid fa-business-time"></i> O Fluxo da Realidade</h3>
+                            <p class="card-p">A agenda do gerente não obedece a um relógio engessado: ela deve ser escrava do fluxo de clientes da loja.</p>
                             <ul class="routine-list">
-                                <li><strong>Preenchimento Obrigatório:</strong> O vendedor deve registrar o cliente e seu próprio nome no orçamento para garantir o vínculo de comissão.</li>
-                                <li><strong>Giro Rápido:</strong> Orçamentos salvos permitem que o gerente acompanhe o funil de vendas não fechadas e ajude a equipe a converter.</li>
+                                <li><strong>Pós-Pico (ex: Segunda-feira):</strong> Foco total em contagem de estoque, identificação de rupturas do final de semana e solicitações de transferência.</li>
+                                <li><strong>Pré-Pico (Recebimento):</strong> Foco em preparação, conferência de lotes, etiquetagem padrão e abastecimento maciço, deixando a loja pronta para o fim de semana.</li>
                             </ul>
                         </div>
                     </div>
 
                     <div class="tab-content" id="w3-t2">
-                        <div class="glass-card">
-                            <h3><i class="fa-solid fa-rotate-left"></i> Fluxo Padrão de Trocas e Devoluções</h3>
-                            <p class="card-p">Trocas mal administradas geram furos de estoque e problemas fiscais:</p>
-                            <ol class="step-list">
-                                <li><strong>Nota de Devolução:</strong> Emitir sempre a nota de devolução de venda no sistema.</li>
-                                <li><strong>Vales-Troca:</strong> Gerar o vale-troca vinculado diretamente ao CPF do cliente original.</li>
-                                <li><strong>Conferência Física:</strong> O item devolvido deve passar por vistoria imediata do gerente ou estoquista antes de voltar para a prateleira.</li>
-                            </ol>
-                        </div>
-                    </div>
-
-                    <div class="tab-content" id="w3-t3">
-                        <div class="glass-card">
-                            <h3><i class="fa-solid fa-chalkboard"></i> Como Treinar Vendedores</h3>
-                            <p class="card-p">Faça uma simulação de venda no balcão da loja:</p>
-                            <ul class="routine-list">
-                                <li>Crie um cenário onde o cliente faz um orçamento, desiste, volta no dia seguinte e quer trocar um item.</li>
-                                <li>Faça o vendedor operar o Olist na sua frente para realizar todo o ciclo de vendas e trocas.</li>
-                                <li>Corrija na hora a postura do vendedor e explique a importância fiscal dos dados preenchidos.</li>
-                            </ul>
+                        <div class="glass-card" style="padding: 20px;">
+                            <h3><i class="fa-solid fa-calendar-day"></i> Atividades por Período</h3>
+                            <table class="tabela-padrao" style="font-size:12px; box-shadow:none; width:100%;">
+                                <thead>
+                                    <tr>
+                                        <th style="padding: 10px;">Período</th>
+                                        <th style="padding: 10px;">Atividade</th>
+                                        <th style="padding: 10px;">Foco</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td style="padding: 8px;">Abertura</td>
+                                        <td style="padding: 8px;"><strong>🔓 Vistoria & Daily</strong></td>
+                                        <td style="padding: 8px;">Loja limpa, TI ligado, meta do dia alinhada.</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="padding: 8px;">Picos</td>
+                                        <td style="padding: 8px;"><strong>🏃 Gestão de Pista</strong></td>
+                                        <td style="padding: 8px;">Presença 100% no salão, apoiando vendas.</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="padding: 8px;">Vales</td>
+                                        <td style="padding: 8px;"><strong>🗂️ Administrativo</strong></td>
+                                        <td style="padding: 8px;">Indicadores, relatórios, feedbacks e auditorias.</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="padding: 8px;">Fechamento</td>
+                                        <td style="padding: 8px;"><strong>✅ Caixa & Report</strong></td>
+                                        <td style="padding: 8px;">Conferência física, venda perdida, fechar loja.</td>
+                                    </tr>
+                                </tbody>
+                            </table>
                         </div>
                     </div>
                 </div>
                 <div class="slide-image">
                     <div class="image-wrapper">
-                        <img src="assets/week3_sales_exchanges.png" alt="Vendas e Trocas">
+                        <img src="assets/week1_routines.png" alt="Rotina Diária">
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Week 4: 5S & Stock Auditing -->
+        <!-- Module 4: Rotina de Sábado (Slide 4) -->
         <section class="slide" id="slide-4">
             <div class="slide-content grid-2col">
                 <div class="slide-text">
-                    <span class="slide-badge">Semana 4</span>
-                    <h2>Estoque de Elite & 5S</h2>
+                    <span class="slide-badge">Módulo 4</span>
+                    <h2>Rotina de Sábado: O Dia do Espetáculo</h2>
                     
                     <div class="tabs">
-                        <button class="tab-btn active" data-tab="w4-t1">Metodologia 5S</button>
-                        <button class="tab-btn" data-tab="w4-t2">Auditoria de Estoque</button>
-                        <button class="tab-btn" data-tab="w4-t3">Zebra e Inventário</button>
+                        <button class="tab-btn active" data-tab="w4-t1">Playbook de Sábado</button>
                     </div>
 
                     <div class="tab-content active" id="w4-t1">
                         <div class="glass-card">
-                            <h3><i class="fa-solid fa-box-open"></i> O Combate ao Inimigo Invisível</h3>
-                            <p class="card-p">A bagunça no estoque é o inimigo que gera atrasos no atendimento e perdas financeiras:</p>
-                            <ul class="routine-list">
-                                <li><strong>Seiri (Descarte):</strong> Separar o que é lixo, caixas vazias ou produtos quebrados.</li>
-                                <li><strong>Seiton (Organização):</strong> Localização fixa para cada item e etiquetas de identificação legíveis.</li>
-                                <li><strong>Seiso (Limpeza):</strong> Rotina diária de varrição e limpeza das prateleiras pelo time de apoio.</li>
-                                <li><strong>Seiketsu e Shitsuke:</strong> Padronização e disciplina para manter as regras de organização.</li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <div class="tab-content" id="w4-t2">
-                        <div class="glass-card">
-                            <h3><i class="fa-solid fa-list-check"></i> Roteiro de Auditoria do Gerente</h3>
-                            <p class="card-p">Toda terça-feira, o gerente deve auditar o estoque físicamente:</p>
-                            <ol class="step-list">
-                                <li><strong>Corredores Livres:</strong> Verificar se há caixas no chão bloqueando a passagem.</li>
-                                <li><strong>Acuracidade de Itens:</strong> Selecionar 5 produtos aleatórios no Olist e contar o estoque físico na prateleira.</li>
-                                <li><strong>Sinalização Visual:</strong> Verificar se as prateleiras estão identificadas corretamente.</li>
-                            </ol>
-                        </div>
-                    </div>
-
-                    <div class="tab-content" id="w4-t3">
-                        <div class="glass-card">
-                            <h3><i class="fa-solid fa-barcode"></i> Uso da Zebra e Inventário Rotativo</h3>
-                            <ul class="routine-list">
-                                <li><strong>Etiquetas Zebra:</strong> Garantir que todos os produtos expostos tenham código de barras legível gerado na impressora Zebra.</li>
-                                <li><strong>Inventário Rotativo:</strong> Não esperar o final do ano para contar o estoque. O gerente deve programar a contagem de uma categoria de produtos por semana.</li>
-                            </ul>
+                            <h3><i class="fa-solid fa-star"></i> Regra Imutável: Zero Burocracia</h3>
+                            <p class="card-p">Sábado é o dia de maior fluxo. O gerente deve deixar de lado papéis e planilhas e focar 100% no cliente.</p>
+                            <div class="metrics-grid">
+                                <div class="metric-box">
+                                    <span class="metric-val">1. Briefing Rápido</span>
+                                    <span class="metric-desc">Alinhamento de 5 min na abertura sobre metas e escala de almoço.</span>
+                                </div>
+                                <div class="metric-box">
+                                    <span class="metric-val">2. Pista Total</span>
+                                    <span class="metric-desc">Gerente flutua no salão, resolve filas de caixa/pacote e aprova descontos rápidos.</span>
+                                </div>
+                                <div class="metric-box">
+                                    <span class="metric-val">3. Check-out Positivo</span>
+                                    <span class="metric-desc">Conferência veloz do caixa final da semana e liberação ágil da equipe.</span>
+                                </div>
+                            </div>
                         </div>
                     </div>
                 </div>
                 <div class="slide-image">
                     <div class="image-wrapper">
-                        <img src="assets/week4_stock_5s.png" alt="5S e Estoque">
+                        <img src="assets/week1_routines.png" alt="Rotina de Sábado">
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Week 5: Cashier Operations & Financial Controls -->
+        <!-- Module 5: Rotina Semanal Detalhada (Slide 5) -->
         <section class="slide" id="slide-5">
             <div class="slide-content grid-2col">
                 <div class="slide-text">
-                    <span class="slide-badge">Semana 5</span>
-                    <h2>Frente de Caixa & Segurança Operacional</h2>
+                    <span class="slide-badge">Módulo 5</span>
+                    <h2>Onboarding de Processos: O "Fazer Junto"</h2>
                     
                     <div class="tabs">
-                        <button class="tab-btn active" data-tab="w5-t1">Fechamento de Caixa</button>
-                        <button class="tab-btn" data-tab="w5-t2">Resolução de Erros</button>
-                        <button class="tab-btn" data-tab="w5-t3">Segurança Operacional</button>
+                        <button class="tab-btn active" data-tab="w5-t1">Liderar pelo Exemplo</button>
+                        <button class="tab-btn" data-tab="w5-t2">Ciclo de 3 Semanas</button>
                     </div>
 
                     <div class="tab-content active" id="w5-t1">
                         <div class="glass-card">
-                            <h3><i class="fa-solid fa-wallet"></i> Rotina de Fechamento em Espécie</h3>
-                            <p class="card-p">Segurança física e precisão contábil no manuseio do dinheiro da loja:</p>
+                            <h3><i class="fa-solid fa-graduation-cap"></i> Mandar Fazer não é o Suficiente</h3>
+                            <p class="card-p">Para consolidar novos processos operacionais (ex: etiquetagem, dobras de VM ou uso do Olist), o gerente deve atuar de forma prática:</p>
                             <ul class="routine-list">
-                                <li><strong>Abertura e Sangria:</strong> Limitar o valor em dinheiro na gaveta do caixa. Realizar sangrias programadas durante o dia.</li>
-                                <li><strong>Dupla Conferência:</strong> O operador de caixa conta o dinheiro na presença do gerente no fechamento diário.</li>
-                                <li><strong>Registro de Divergências:</strong> Qualquer sobra ou falta de caixa deve ser registrada no sistema Olist de forma transparente, apontando o responsável.</li>
+                                <li><strong>Inicie a Tarefa:</strong> Defina o padrão visível na prática (ex: mostrar exatamente onde a etiqueta deve ir sem cobrir selos importantes).</li>
+                                <li><strong>Explique o "Porquê":</strong> Funcionários que entendem o motivo de uma regra a executam com muito mais capricho e rigor.</li>
+                                <li><strong>Validação Presencial:</strong> Fique ao lado do operador nas primeiras tentativas e dê feedback em tempo real.</li>
                             </ul>
                         </div>
                     </div>
 
                     <div class="tab-content" id="w5-t2">
                         <div class="glass-card">
-                            <h3><i class="fa-solid fa-circle-xmark"></i> Erros Frequentes de Operação</h3>
-                            <p class="card-p">Gargalos reais e como resolvê-los na ponta:</p>
+                            <h3><i class="fa-solid fa-arrows-spin"></i> O Ciclo de Implantação</h3>
+                            <p class="card-p">Use a regra das 3 semanas ao inserir qualquer nova rotina no time:</p>
                             <ul class="routine-list">
-                                <li><strong>Taxas e Parcelamentos:</strong> Orientar a registrar exatamente a quantidade de parcelas no Olist para bater com a máquina de cartão.</li>
-                                <li><strong>Lançamentos sem Cliente:</strong> Exigir preenchimento dos dados nas duplicatas para evitar Contas a Receber (CR) sem identificação.</li>
-                                <li><strong>Instrução Rápida:</strong> Se um operador cometer erros recorrentes, o gerente deve retirá-lo da operação ativa por 30 minutos para reciclagem.</li>
+                                <li><strong>Semana 1: Fazer Junto.</strong> O gerente executa a rotina lado a lado com o responsável direto, sanando todas as dúvidas.</li>
+                                <li><strong>Semana 2: Delegar e Auditar.</strong> O funcionário faz sozinho, mas o gerente audita diariamente, corrigindo desvios imediatamente.</li>
+                                <li><strong>Semana 3: Consolidar.</strong> A rotina vira hábito. Auditorias passam a ser semanais e o padrão está estabelecido.</li>
                             </ul>
-                        </div>
-                    </div>
-
-                    <div class="tab-content" id="w5-t3">
-                        <div class="glass-card">
-                            <h3><i class="fa-solid fa-shield-halved"></i> Controles Antifraude e Vales</h3>
-                            <p class="card-p">Gerentes devem gerenciar a concessão de descontos e geração de vales:</p>
-                            <ol class="step-list">
-                                <li><strong>Senha do Gerente:</strong> Nunca compartilhar senhas administrativas com operadores.</li>
-                                <li><strong>Auditoria de Descontos:</strong> Monitorar semanalmente se algum vendedor ou caixa está concedendo descontos acima do limite permitido.</li>
-                            </ol>
                         </div>
                     </div>
                 </div>
                 <div class="slide-image">
                     <div class="image-wrapper">
-                        <img src="assets/week5_cashier.png" alt="Caixa e Financeiro">
+                        <img src="assets/week2_people.png" alt="Onboarding de Processo">
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Week 6: Omnichannel & Expedition -->
+        <!-- Module 6: Indicadores Vitais (Slide 6) -->
         <section class="slide" id="slide-6">
             <div class="slide-content grid-2col">
                 <div class="slide-text">
-                    <span class="slide-badge">Semana 6</span>
-                    <h2>Atendimento Omnichannel & Expedição</h2>
+                    <span class="slide-badge">Módulo 6</span>
+                    <h2>Domínio dos Indicadores Vitais</h2>
                     
                     <div class="tabs">
-                        <button class="tab-btn active" data-tab="w6-t1">Central de Atendimento</button>
-                        <button class="tab-btn" data-tab="w6-t2">Fluxo de Expedição</button>
-                        <button class="tab-btn" data-tab="w6-t3">Casos Especiais</button>
+                        <button class="tab-btn active" data-tab="w6-t1">Os 6 KPIs</button>
                     </div>
 
                     <div class="tab-content active" id="w6-t1">
                         <div class="glass-card">
-                            <h3><i class="fa-solid fa-headset"></i> Orientação para Central de Atendimento</h3>
-                            <p class="card-p">Padronização de abordagens e contatos omnichannel da Casas Goianita:</p>
-                            <ul class="routine-list">
-                                <li><strong>Abordagem Humanizada:</strong> Resolução ágil de dúvidas sobre o catálogo online e andamento de pedidos.</li>
-                                <li><strong>Conexão Loja-Online:</strong> A central de atendimento deve transferir o cliente para a loja física mais próxima caso haja interesse em ver o produto presencialmente.</li>
-                            </ul>
+                            <h3><i class="fa-solid fa-brain"></i> Sabidos de Cor</h3>
+                            <p class="card-p">Um gerente estrategista deve saber de memória, a qualquer momento do dia, os indicadores essenciais de sua unidade:</p>
+                            <div class="metrics-grid" style="grid-template-columns: repeat(3, 1fr);">
+                                <div class="metric-box" style="padding:10px;">
+                                    <span class="metric-val" style="font-size:14px; color:var(--accent-blue);">1. % Meta</span>
+                                    <span class="metric-desc" style="font-size:11px;">Alcançada no mês.</span>
+                                </div>
+                                <div class="metric-box" style="padding:10px;">
+                                    <span class="metric-val" style="font-size:14px; color:var(--accent-blue);">2. Faturamento</span>
+                                    <span class="metric-desc" style="font-size:11px;">Bruto diário e acumulado.</span>
+                                </div>
+                                <div class="metric-box" style="padding:10px;">
+                                    <span class="metric-val" style="font-size:14px; color:var(--accent-blue);">3. Ticket Médio</span>
+                                    <span class="metric-desc" style="font-size:11px;">Gasto médio por cliente.</span>
+                                </div>
+                                <div class="metric-box" style="padding:10px;">
+                                    <span class="metric-val" style="font-size:14px; color:var(--accent-blue);">4. Vol. Vendas</span>
+                                    <span class="metric-desc" style="font-size:11px;">Quantidade de cupons.</span>
+                                </div>
+                                <div class="metric-box" style="padding:10px;">
+                                    <span class="metric-val" style="font-size:14px; color:var(--accent-blue);">5. Desconto R$</span>
+                                    <span class="metric-desc" style="font-size:11px;">Valor absoluto concedido.</span>
+                                </div>
+                                <div class="metric-box" style="padding:10px;">
+                                    <span class="metric-val" style="font-size:14px; color:var(--accent-blue);">6. % Desconto</span>
+                                    <span class="metric-desc" style="font-size:11px;">Percentual sobre vendas.</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="slide-image">
+                    <div class="image-wrapper">
+                        <img src="assets/week1_routines.png" alt="Indicadores Vitais">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Module 7: Descontos (Slide 7) -->
+        <section class="slide" id="slide-7">
+            <div class="slide-content grid-2col">
+                <div class="slide-text">
+                    <span class="slide-badge">Módulo 7</span>
+                    <h2>Política de Descontos</h2>
+                    
+                    <div class="tabs">
+                        <button class="tab-btn active" data-tab="w7-t1">Tabela de Limites</button>
+                        <button class="tab-btn" data-tab="w7-t2">A Arte da Negociação</button>
+                    </div>
+
+                    <div class="tab-content active" id="w7-t1">
+                        <div class="glass-card" style="padding:20px;">
+                            <h3><i class="fa-solid fa-percent"></i> Regras de Concessão de Desconto</h3>
+                            <table class="tabela-padrao" style="font-size:11px; width:100%; box-shadow:none;">
+                                <thead>
+                                    <tr>
+                                        <th style="padding:8px;">Forma / Situação</th>
+                                        <th style="padding:8px;">Desconto</th>
+                                        <th style="padding:8px;">Autonomia</th>
+                                        <th style="padding:8px;">Permissão</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Pix ou Dinheiro à Vista</td>
+                                        <td><strong>Até 5%</strong></td>
+                                        <td>Vendedor</td>
+                                        <td><span class="badge badge-sim" style="font-size:10px; padding:2px 6px;">Permitido</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>Cartão de Crédito/Débito</td>
+                                        <td><strong>Evitar</strong></td>
+                                        <td>Gerente</td>
+                                        <td><span class="badge badge-cuidado" style="font-size:10px; padding:2px 6px;">Com Cautela</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>Produtos em Promoção</td>
+                                        <td><strong>0%</strong></td>
+                                        <td>Gerente (Bloq. Olist)</td>
+                                        <td><span class="badge badge-nao" style="font-size:10px; padding:2px 6px;">Proibido</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>Acima de 5% (Geral)</td>
+                                        <td><strong>Tabela Dir.</strong></td>
+                                        <td>Diretoria</td>
+                                        <td><span class="badge badge-nao" style="font-size:10px; padding:2px 6px;">Proibido</span></td>
+                                    </tr>
+                                </tbody>
+                            </table>
                         </div>
                     </div>
 
-                    <div class="tab-content" id="w6-t2">
+                    <div class="tab-content" id="w7-t2">
                         <div class="glass-card">
-                            <h3><i class="fa-solid fa-truck-ramp-box"></i> Fluxo de Expedição do E-commerce</h3>
-                            <p class="card-p">Integração física para envio de vendas online (VTEX, Olist, Mercado Livre):</p>
-                            <ol class="step-list">
-                                <li><strong>Separação de Pedidos:</strong> O sistema notifica a venda; o estoquista localiza o produto imediatamente na prateleira auditada.</li>
-                                <li><strong>Embalagem e Etiqueta:</strong> Colar a etiqueta de envio e NF de forma visível e embalar o produto de forma protegida.</li>
-                                <li><strong>Despacho:</strong> Manter a área de coleta organizada para os motoristas parceiros ou coleta do Mercado Livre/Shopee.</li>
-                            </ol>
-                        </div>
-                    </div>
-
-                    <div class="tab-content" id="w6-t3">
-                        <div class="glass-card">
-                            <h3><i class="fa-solid fa-gift"></i> Presentes e Logística Própria</h3>
+                            <h3><i class="fa-solid fa-handshake-simple"></i> Gerar Valor Antes do Desconto</h3>
+                            <p class="card-p">O desconto custa dinheiro real da margem da empresa. Ensine seus vendedores a agregarem valor antes de ceder no preço:</p>
                             <ul class="routine-list">
-                                <li><strong>Entrega de Presentes:</strong> Certificar-se de que compras de presentes tenham etiquetas de troca sem a exibição do valor/preço na peça.</li>
-                                <li><strong>Motorista Próprio:</strong> Organizar a rota lógica das entregas locais do dia para otimizar o tempo do motorista e diminuir os custos operacionais.</li>
+                                <li>Oferecer produtos complementares (cross-sell).</li>
+                                <li>Explicar a qualidade técnica de fabricação dos produtos (curadoria).</li>
+                                <li>Focar na garantia e facilidade de assistência/devolução local na Casas Goianita.</li>
                             </ul>
                         </div>
                     </div>
                 </div>
                 <div class="slide-image">
                     <div class="image-wrapper">
-                        <img src="assets/week6_omnichannel.png" alt="Expedição Omnichannel">
+                        <img src="assets/week3_sales_exchanges.png" alt="Política de Descontos">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Module 8: Trocas (Slide 8) -->
+        <section class="slide" id="slide-8">
+            <div class="slide-content grid-2col">
+                <div class="slide-text">
+                    <span class="slide-badge">Módulo 8</span>
+                    <h2>Processo Padrão de Trocas</h2>
+                    
+                    <div class="tabs">
+                        <button class="tab-btn active" data-tab="w8-t1">Fluxo do Processo</button>
+                    </div>
+
+                    <div class="tab-content active" id="w8-t1">
+                        <div class="glass-card">
+                            <h3><i class="fa-solid fa-rotate-left"></i> Autorização Exclusiva da Gerência</h3>
+                            <p class="card-p">Toda troca é uma oportunidade de fidelização (CX) e deve seguir a seguinte esteira rígida no Olist:</p>
+                            <ol class="step-list">
+                                <li><strong>Filtro e Validação:</strong> Validar se está dentro das regras (7 dias para arrependimento, 30 dias para defeito de fabricação). Localizar o cupom original no ERP para validar valores pagos.</li>
+                                <li><strong>Resolução de Conflitos:</strong> O gerente assume o atendimento caso o cliente esteja irritado ou insatisfeito.</li>
+                                <li><strong>Auditoria de Motivo:</strong> Entender se o produto veio com defeito (separar para o fornecedor) ou se a venda foi mal conduzida pelo vendedor.</li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+                <div class="slide-image">
+                    <div class="image-wrapper">
+                        <img src="assets/week3_sales_exchanges.png" alt="Processo de Trocas">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Module 9: Auditoria de Estoque (Slide 9) -->
+        <section class="slide" id="slide-9">
+            <div class="slide-content grid-2col">
+                <div class="slide-text">
+                    <span class="slide-badge">Módulo 9</span>
+                    <h2>Auditoria de Estoque & Contagens</h2>
+                    
+                    <div class="tabs">
+                        <button class="tab-btn active" data-tab="w9-t1">Regra Antifraude</button>
+                        <button class="tab-btn" data-tab="w9-t2">Ciclo de Contagem</button>
+                    </div>
+
+                    <div class="tab-content active" id="w9-t1">
+                        <div class="glass-card">
+                            <h3><i class="fa-solid fa-eye"></i> A Contagem Inteligente (Surpresa)</h3>
+                            <p class="card-p">O ERP Olist é preciso, mas a contagem serve para auditar o fator humano (desvios, quebras sem registro, furos fiscais):</p>
+                            <ul class="routine-list">
+                                <li><strong>Evite o Vício:</strong> Não conte apenas os produtos mais famosos ou "Curva A". Funcionários decoram esses relatórios.</li>
+                                <li><strong>Itens Aleatórios:</strong> Insira na contagem semanal de 3 a 4 itens de baixo giro ou escondidos no depósito. Isso força uma auditoria real das prateleiras.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="tab-content" id="w9-t2">
+                        <div class="glass-card">
+                            <h3><i class="fa-solid fa-arrows-left-right"></i> As 3 Tentativas de Contagem</h3>
+                            <ol class="step-list">
+                                <li><strong>1ª Contagem (Equipe):</strong> Realizada pelo estoquista designado. Se bater com o Olist, encerra-se.</li>
+                                <li><strong>2ª Contagem (Gerente):</strong> Havendo divergência, o próprio gerente refaz a contagem. Isso resolve a grande maioria dos erros físicos/digitação.</li>
+                                <li><strong>3ª Contagem (Exceção Grave):</strong> Se o erro persistir, indica furo sistêmico, desvio ou furto real. O gerente deve acionar a Diretoria imediatamente.</li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+                <div class="slide-image">
+                    <div class="image-wrapper">
+                        <img src="assets/week4_stock_5s.png" alt="Auditoria de Estoque">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Module 10: Checklists Operacionais (Slide 10) -->
+        <section class="slide" id="slide-10">
+            <div class="slide-content grid-2col">
+                <div class="slide-text">
+                    <span class="slide-badge">Módulo 10</span>
+                    <h2>Checklists Operacionais</h2>
+                    
+                    <div class="tabs">
+                        <button class="tab-btn active" data-tab="w10-t1">Abertura & Fechamento</button>
+                        <button class="tab-btn" data-tab="w10-t2">Suporte de TI & Zebra</button>
+                    </div>
+
+                    <div class="tab-content active" id="w10-t1">
+                        <div class="glass-card" style="padding: 20px;">
+                            <div class="metrics-grid" style="gap:10px;">
+                                <div class="metric-box" style="padding: 10px;">
+                                    <span class="metric-val" style="font-size:14px;"><i class="fa-solid fa-sun"></i> Abertura</span>
+                                    <ul class="routine-list" style="font-size:11px; margin-top:5px;">
+                                        <li style="margin-bottom:4px; padding-left:15px;">Desarmar alarme, luzes, som.</li>
+                                        <li style="margin-bottom:4px; padding-left:15px;">Ligar ar-condicionado.</li>
+                                        <li style="margin-bottom:4px; padding-left:15px;">Limpeza de fachada/calçada.</li>
+                                        <li style="margin-bottom:4px; padding-left:15px;">VM de entrada impecável.</li>
+                                    </ul>
+                                </div>
+                                <div class="metric-box" style="padding: 10px;">
+                                    <span class="metric-val" style="font-size:14px;"><i class="fa-solid fa-moon"></i> Fechamento</span>
+                                    <ul class="routine-list" style="font-size:11px; margin-top:5px;">
+                                        <li style="margin-bottom:4px; padding-left:15px;">Recolher itens abandonados.</li>
+                                        <li style="margin-bottom:4px; padding-left:15px;">Desligar ar e som.</li>
+                                        <li style="margin-bottom:4px; padding-left:15px;">Fechamento Olist finalizado.</li>
+                                        <li style="margin-bottom:4px; padding-left:15px;">Travar portas, armar alarme.</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="tab-content" id="w10-t2">
+                        <div class="glass-card">
+                            <h3><i class="fa-solid fa-microchip"></i> Resolução de Problemas Básicos</h3>
+                            <p class="card-p">O gerente deve inspecionar problemas simples antes de acionar o suporte de TI:</p>
+                            <ul class="routine-list">
+                                <li><strong>Computador Espelho:</strong> Conhecer o fluxo de contingência física (passar os cabos do monitor/gaveta para a máquina espelho).</li>
+                                <li><strong>Calibração Zebra:</strong> Saber calibrar fita (ribbon) e bobinas antes de precificações de grande volume.</li>
+                                <li><strong>Impressoras Fiscais:</strong> Verificar encaixes de papel, energia e limpeza de roletes.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="slide-image">
+                    <div class="image-wrapper">
+                        <img src="assets/week5_cashier.png" alt="Checklists Operacionais">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Module 11: Compras & Curadoria (Slide 11) -->
+        <section class="slide" id="slide-11">
+            <div class="slide-content grid-2col">
+                <div class="slide-text">
+                    <span class="slide-badge">Módulo 11</span>
+                    <h2>Compras e Curadoria de Produtos</h2>
+                    
+                    <div class="tabs">
+                        <button class="tab-btn active" data-tab="w11-t1">Voz Ativa</button>
+                        <button class="tab-btn" data-tab="w11-t2">Recebimento & Parceiros</button>
+                    </div>
+
+                    <div class="tab-content active" id="w11-t1">
+                        <div class="glass-card">
+                            <h3><i class="fa-solid fa-clipboard-question"></i> Compras Baseadas em Venda Perdida</h3>
+                            <p class="card-p">As requisições enviadas ao comprador (Curuca) não podem ser informais. Devem se pautar nas necessidades reais da pista:</p>
+                            <ul class="routine-list">
+                                <li><strong>Registro de Venda Perdida:</strong> A equipe deve registrar rigidamente itens que os clientes procuram e que estão sem saldo.</li>
+                                <li><strong>Filtro de Qualidade:</strong> O gerente atua como barreira contra produtos Curva C inúteis ou de qualidade questionável (quebras constantes).</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="tab-content" id="w11-t2">
+                        <div class="glass-card">
+                            <h3><i class="fa-solid fa-handshake"></i> Atendimento a Representantes Comerciais</h3>
+                            <p class="card-p">O bom relacionamento gera vantagens comerciais valiosas:</p>
+                            <ul class="routine-list">
+                                <li><strong>Receber Muito Bem:</strong> Tratar representantes comerciais de marcas parceiras com empatia e profissionalismo.</li>
+                                <li><strong>Vantagens:</strong> Acesso prioritário a bonificações, mostruários gratuitos para vitrines, promoções fechadas e lançamentos de produtos exclusivos no mercado local.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="slide-image">
+                    <div class="image-wrapper">
+                        <img src="assets/week4_stock_5s.png" alt="Compras e Curadoria">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Module 12: Gestão Estratégica & Estoque (Slide 12) -->
+        <section class="slide" id="slide-12">
+            <div class="slide-content grid-2col">
+                <div class="slide-text">
+                    <span class="slide-badge">Módulo 12</span>
+                    <h2>Gestão Estratégica e Inteligência de Estoque</h2>
+                    
+                    <div class="tabs">
+                        <button class="tab-btn active" data-tab="w12-t1">Olist & Relatórios</button>
+                        <button class="tab-btn" data-tab="w12-t2">Transferências Rápidas</button>
+                    </div>
+
+                    <div class="tab-content active" id="w12-t1">
+                        <div class="glass-card">
+                            <h3><i class="fa-solid fa-chart-pie"></i> Estratégia de Giro e Curva ABC</h3>
+                            <p class="card-p">Garantir capital de giro eficiente analisando o estoque com apoio do ERP Olist:</p>
+                            <ul class="routine-list">
+                                <li><strong>Curva A (20% dos itens, 80% do faturamento):</strong> Exposição perfeita, controle de estoque rígido para evitar faltas.</li>
+                                <li><strong>Curva C (Itens sem giro):</strong> Combos promocionais, descontos agressivos para desocupar espaço de prateleira e limpar capital parado.</li>
+                                <li><strong>Giro de Estoque:</strong> Acompanhar permanência média de itens e evitar "estoques cemitério".</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="tab-content" id="w12-t2">
+                        <div class="glass-card">
+                            <h3><i class="fa-solid fa-truck-fast"></i> Transferências de Emergência</h3>
+                            <p class="card-p">Um produto Curva A acabou no sábado? O processo não pode esperar a semana útil:</p>
+                            <ol class="step-list">
+                                <li>Consultar o saldo no Olist em outras filiais ou no depósito central.</li>
+                                <li>Criar solicitação no grupo de WhatsApp de gestão para liberação imediata da transferência.</li>
+                                <li>Emitir NF-e e providenciar o recebimento rápido na segunda-feira pela manhã.</li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+                <div class="slide-image">
+                    <div class="image-wrapper">
+                        <img src="assets/week4_stock_5s.png" alt="Gestão Estratégica">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Module 13: Ciclos de Médio Prazo (Slide 13) -->
+        <section class="slide" id="slide-13">
+            <div class="slide-content grid-2col">
+                <div class="slide-text">
+                    <span class="slide-badge">Módulo 13</span>
+                    <h2>Ciclos Mensais & Feedbacks</h2>
+                    
+                    <div class="tabs">
+                        <button class="tab-btn active" data-tab="w13-t1">Rituais do Mês</button>
+                        <button class="tab-btn" data-tab="w13-t2">Feedback 1-on-1</button>
+                    </div>
+
+                    <div class="tab-content active" id="w13-t1">
+                        <div class="glass-card">
+                            <h3><i class="fa-solid fa-calendar-check"></i> Rotina Mensal da Liderança</h3>
+                            <p class="card-p">Processos a médio prazo que estruturam os resultados gerais:</p>
+                            <ul class="routine-list">
+                                <li><strong>Reunião com Vendedores (Mensal):</strong> Lançamento das metas de vendas da loja para o novo mês na primeira semana.</li>
+                                <li><strong>Reunião com a Diretoria (Fechamento):</strong> Análise de balanços, comissões finais, lucros e novos planos táticos.</li>
+                                <li><strong>Treinamento Quinzenal Olist:</strong> Capacitação rápida da equipe sobre novas regras operacionais do ERP e análise de erros recorrentes.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="tab-content" id="w13-t2">
+                        <div class="glass-card">
+                            <h3><i class="fa-solid fa-clipboard-user"></i> Agenda Sagrada de Desenvolvimento</h3>
+                            <p class="card-p">Reunião individual de 15 minutos com cada vendedor, realizada nos períodos de vale (horários calmos):</p>
+                            <ol class="step-list">
+                                <li><strong>Reconhecimento:</strong> Elogiar postura, VM ou esforço visível.</li>
+                                <li><strong>Dados:</strong> Mostrar os indicadores individuais (Faturamento, Ticket Médio, Conversão).</li>
+                                <li><strong>Ação:</strong> Definir apenas um ponto para melhorar até o próximo ciclo e assinar plano em conjunto.</li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+                <div class="slide-image">
+                    <div class="image-wrapper">
+                        <img src="assets/week1_routines.png" alt="Ciclos Mensais">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Module 14: Gestão de Pessoal & Disciplina (Slide 14) -->
+        <section class="slide" id="slide-14">
+            <div class="slide-content grid-2col">
+                <div class="slide-text">
+                    <span class="slide-badge">Módulo 14</span>
+                    <h2>Gestão de Pessoal & Disciplina</h2>
+                    
+                    <div class="tabs">
+                        <button class="tab-btn active" data-tab="w14-t1">Disciplina & Ponto</button>
+                        <button class="tab-btn" data-tab="w14-t2">Cadeia de Comando</button>
+                    </div>
+
+                    <div class="tab-content active" id="w14-t1">
+                        <div class="glass-card">
+                            <h3><i class="fa-solid fa-user-shield"></i> Resguardo Jurídico e Firmeza</h3>
+                            <p class="card-p">Um ambiente de trabalho profissional exige o cumprimento integral das normas estabelecidas:</p>
+                            <ul class="routine-list">
+                                <li><strong>Medidas Disciplinares Formais:</strong> Advertências no corredor não têm valor. Siga o fluxo escrito: 1ª Advertência escrita -> 2ª Advertência escrita -> 3ª Suspensão -> Justa causa.</li>
+                                <li><strong>Controle de Ponto:</strong> Rigor absoluto na carga horária de 44h semanais. Sem acertos de ponto por favoritismo.</li>
+                                <li><strong>Escalas de Sábado:</strong> Distribuir folgas e emendas de forma estritamente justa e equilibrada entre todos.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="tab-content" id="w14-t2">
+                        <div class="glass-card">
+                            <h3><i class="fa-solid fa-sitemap"></i> Respeito à Liderança do Gerente</h3>
+                            <p class="card-p">Para evitar a desautorização e conflitos internos, a Casas Goianita segue a cadeia de comando:</p>
+                            <ul class="routine-list">
+                                <li><strong>Canais Oficiais:</strong> Funcionários não devem contatar diretamente a Diretoria (Seu Carlos, Curuca) para burlar decisões ou pedir privilégios.</li>
+                                <li><strong>Encaminhamento:</strong> Caso um funcionário recorra aos donos diretamente, a diretoria o direcionará de volta ao gerente para validação formal.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="slide-image">
+                    <div class="image-wrapper">
+                        <img src="assets/week2_people.png" alt="Gestão de Pessoal">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Module 15: Comportamental & CX (Slide 15) -->
+        <section class="slide" id="slide-15">
+            <div class="slide-content grid-2col">
+                <div class="slide-text">
+                    <span class="slide-badge">Módulo 15</span>
+                    <h2>CX & Atendimento Comportamental</h2>
+                    
+                    <div class="tabs">
+                        <button class="tab-btn active" data-tab="w15-t1">Rapport & Conexão</button>
+                        <button class="tab-btn" data-tab="w15-t2">Os 4 Perfis</button>
+                    </div>
+
+                    <div class="tab-content active" id="w15-t1">
+                        <div class="glass-card">
+                            <h3><i class="fa-solid fa-face-smile-beam"></i> A Conexão com o Cliente</h3>
+                            <p class="card-p">Rapport é o alinhamento da sintonia com o cliente para gerar vendas fluidas e lidar com reclamações de forma tranquila:</p>
+                            <ul class="routine-list">
+                                <li><strong>Espelhamento Sutil:</strong> Adequar o tom de voz, velocidade da fala e gestos à postura do cliente na loja.</li>
+                                <li><strong>Escuta Ativa:</strong> Entender a necessidade doméstica do cliente antes de empurrar o produto de maior preço.</li>
+                                <li><strong>Empatia no Conflito:</strong> Demonstrar acolhimento e escutar a queixa do cliente sem reações defensivas.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="tab-content" id="w15-t2">
+                        <div class="glass-card" style="padding: 15px;">
+                            <h3><i class="fa-solid fa-users-viewfinder"></i> Adaptação de Atendimento</h3>
+                            <div class="metrics-grid" style="gap:8px;">
+                                <div class="metric-box" style="padding: 10px;">
+                                    <span class="metric-val" style="font-size:12px; color:#ef4444;">1. Pragmático / Dominante</span>
+                                    <span class="metric-desc" style="font-size:11px;">Rápido, focado e direto. Vá direto ao ponto, não enrole com apresentações longas.</span>
+                                </div>
+                                <div class="metric-box" style="padding: 10px;">
+                                    <span class="metric-val" style="font-size:12px; color:#eab308;">2. Comunicativo / Influente</span>
+                                    <span class="metric-desc" style="font-size:11px;">Conversador, sorridente. Deixe-o contar histórias, concorde e mostre entusiasmo nas escolhas.</span>
+                                </div>
+                                <div class="metric-box" style="padding: 10px;">
+                                    <span class="metric-val" style="font-size:12px; color:#22c55e;">3. Paciente / Estável</span>
+                                    <span class="metric-desc" style="font-size:11px;">Calmo e indeciso. Não o pressione. Transmita garantias e o guie passo a passo.</span>
+                                </div>
+                                <div class="metric-box" style="padding: 10px;">
+                                    <span class="metric-val" style="font-size:12px; color:#3b82f6;">4. Analítico / Conforme</span>
+                                    <span class="metric-desc" style="font-size:11px;">Exige especificações, lê manuais. Demonstre amplo conhecimento técnico e fatos.</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="slide-image">
+                    <div class="image-wrapper">
+                        <img src="assets/week2_people.png" alt="Atendimento Comportamental">
                     </div>
                 </div>
             </div>
@@ -412,20 +815,29 @@
     <footer class="app-footer">
         <button class="btn-control" id="prev-btn" onclick="prevSlide()"><i class="fa-solid fa-chevron-left"></i> Anterior</button>
         <div class="slide-counter">
-            <span id="current-slide-num">1</span> de <span id="total-slide-num">6</span>
+            <span id="current-slide-num">0</span> de <span id="total-slide-num">15</span>
         </div>
         
         <!-- Quick Navigation Menu -->
         <div class="quick-nav">
             <button class="btn-control btn-menu" id="menu-btn"><i class="fa-solid fa-bars"></i> Módulos</button>
             <div class="dropdown-menu" id="dropdown-nav">
-                <a href="#" onclick="goToSlide(0)">Início</a>
-                <a href="#" onclick="goToSlide(1)">Semana 1: Rotinas & KPIs</a>
-                <a href="#" onclick="goToSlide(2)">Semana 2: Gestão de Pessoas</a>
-                <a href="#" onclick="goToSlide(3)">Semana 3: Vendas & Trocas</a>
-                <a href="#" onclick="goToSlide(4)">Semana 4: Estoque & 5S</a>
-                <a href="#" onclick="goToSlide(5)">Semana 5: Frente de Caixa</a>
-                <a href="#" onclick="goToSlide(6)">Semana 6: Omnichannel</a>
+                <a href="#" onclick="goToSlide(0)">Capa / Início</a>
+                <a href="#" onclick="goToSlide(1)">Módulo 1: O Papel do Gerente</a>
+                <a href="#" onclick="goToSlide(2)">Módulo 2: Reunião Semanal</a>
+                <a href="#" onclick="goToSlide(3)">Módulo 3: Rotina Diária</a>
+                <a href="#" onclick="goToSlide(4)">Módulo 4: Rotina de Sábado</a>
+                <a href="#" onclick="goToSlide(5)">Módulo 5: Onboarding e Treinamento</a>
+                <a href="#" onclick="goToSlide(6)">Módulo 6: Indicadores Vitais</a>
+                <a href="#" onclick="goToSlide(7)">Módulo 7: Política de Descontos</a>
+                <a href="#" onclick="goToSlide(8)">Módulo 8: Processo de Trocas</a>
+                <a href="#" onclick="goToSlide(9)">Módulo 9: Auditoria de Estoque</a>
+                <a href="#" onclick="goToSlide(10)">Módulo 10: Checklists Operacionais</a>
+                <a href="#" onclick="goToSlide(11)">Módulo 11: Compras & Curadoria</a>
+                <a href="#" onclick="goToSlide(12)">Módulo 12: Gestão Estratégica</a>
+                <a href="#" onclick="goToSlide(13)">Módulo 13: Ciclos de Médio Prazo</a>
+                <a href="#" onclick="goToSlide(14)">Módulo 14: Pessoal & Disciplina</a>
+                <a href="#" onclick="goToSlide(15)">Módulo 15: Comportamental & CX</a>
             </div>
         </div>
 
